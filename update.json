@@ -1,15 +1,15 @@
 {
   "latestVersionCode": 3,
-  "latestVersionName": "2.8",
+  "latestVersionName": "2.9",
   "mandatory": false,
   "title": "LankaCine Critical Update",
   "releaseNotes": "",
-  "downloadUrl": "https://github.com/dilantha075rox-droid/lankacine-updates/releases/latest/download/LankaCine-latest.apk",
+  "downloadUrl": "https://github.com/dilantha075rox-droid/lankacine-updates/releases/download/V2.9/LankaCine-latest.apk",
   "notifications": [
     {
-      "id": "notice_2026_11_24_3",
-      "title": "BUG FIX AND 4K STREAMING ",
-      "message": "Added Google Sign-In & Cloud Sync (Favorites, Watch History & Settings),Fixed Android TV remote controls & in-player quality switching,Added in-app Check Updates & notification alerts",
+      "id": "notice_2026_12_02_1",
+      "title": "BUG FIX ANDROID TV PLAYBACK",
+      "message": " Fixed Android TV remote controls (Play/Pause, OK, Forward/Rewind) stopping after player controls auto-hide. Improved TV player D-Pad focus reliability across all controls.",
       "actionUrl": "",
       "actionLabel": "Open",
       "enabled": true,
